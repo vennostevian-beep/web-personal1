@@ -1,0 +1,447 @@
+body{
+    max-width: 100%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.background1{
+    background-image: url(iqbal-aditama\ -\ 4z1tnCMKvg-unsplash.jpg);
+    width: 100%;
+    height: 80vh;
+    background-position: bottom;
+    background-size: cover;
+    margin-bottom: -200px;    
+}
+.atas1{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 0 90px;
+    border-radius: 8px;
+    position: fixed;
+    width: 100%;
+    padding: 12px;
+    backdrop-filter: blur(3px);
+}
+.atas2{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: 300px;
+}
+.nav1{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    color: white;
+}
+.nav1 a{
+    color: black;
+    text-decoration: none;
+}
+.nav2{
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    margin-left: 500px;
+}
+.tengah{
+    margin-left:50px ;
+    margin-top: 150px;
+}
+.nature{
+    padding: 4px;
+    background-color: bisque;
+    border-radius: 20px;
+    width: 290px;
+}
+.tulisan{
+    color: white;
+    display: flex;
+    justify-content: center;
+    
+}
+.kotak{
+    padding: 15px;
+    background-color: white;
+    border-radius: 20px;
+    width: 200px;
+    box-shadow: 0 0 10px;
+    transition: 0.5s;
+}
+.kotak:hover{
+    background-color: gray;
+    border-radius: 10px;
+    color: blue;
+    font-size: 15px;
+    font-weight: bold;
+    width: 200px;
+    height: 20px;
+}
+.kotak a{
+    text-decoration: none;
+    padding-left: 50px;
+}
+.bungkus{
+    display: flex;
+    justify-content: center;
+}
+.bawah{
+    height: 2000px;
+    background-color: rgb(204, 236, 208);
+    margin-top: 100px;
+}
+.bawah1{
+    display: flex;
+    justify-content: center;
+}
+.kotak1{
+    padding: 20px;
+    border-radius: 15px;
+    background-color: white;
+    width: 400px;
+    box-shadow: 0 0 12px;
+}
+.info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 300px;
+    margin-top: 30px;
+}
+.tulisan4{
+    color: rgb(82, 119, 82);
+}
+.anu{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.gambar{
+    display: flex;
+    flex-direction: column;
+}
+.wisata1{
+    margin-top: 50px;
+    display: flex;
+    gap: 100px;
+    box-shadow: 0 0 12px;
+}
+.bawahnya{
+    background-color: white;
+    text-align: center;
+    width: 450px;
+}
+.bawahnya a{
+    text-decoration: none;
+    color: black;
+}
+.footer{
+    background-color: black;
+    width: 100%;
+    height: 50vh;
+    color: white;
+    display: flex;
+}
+.tulisan5{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin-top: -80px;
+    color: white;
+}
+.tulisan7{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    margin-top: 10px;
+    gap: 30px;
+}
+.tulisan7 a{
+    text-decoration: none;
+    color: rgb(90, 83, 83);
+}
+.tulisan8{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    margin-top: 10px;
+    gap: 30px;
+}
+.tulisan8 a{
+    text-decoration: none;
+    color: rgb(90, 83, 83);
+}
+.tulisan9{
+    display: flex;
+    flex-direction: column;
+    margin-left: 400px;
+    margin-top: 50px;
+    gap: 20px;
+}
+.tulisan9 a{
+    color: rgb(90, 83, 83);
+    text-decoration: none;
+}
+.tulisan10{
+    margin-left: 100px;
+    margin-top: 170px;
+    display: flex;
+    flex-direction: column;
+}
+.tulisan10 a{
+    text-decoration: none;
+    color: rgb(90, 83, 83);
+}
+.tulisan11{
+    margin-left: 350px;
+    margin-top: 100px;
+}
+.tulisan11 a{
+    text-decoration: none;
+    color: blue;
+}
+.tulisan11 p{
+    color: blue;
+}
+.logo1{
+    margin-left: 300px;
+    margin-top: 50px;
+}
+.garis2{
+    transform: translateY(-100px);
+}
+.kotak2{
+    padding: 15px;
+    background-color: white;
+    border-radius: 20px;
+    width: 200px;
+}
+.kotak2 a{
+    text-decoration: none;
+    padding-left: 50px;
+    display: flex;
+}
+.background2{
+    background-image: url(filipe-freitas-Ed7d2k_oknc-unsplash\ \(1\).jpg);
+    height: 70vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.wisata2{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 150px;
+    transform: translateY(50px);
+}
+.gambar2{
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 15px white;
+}
+.judul{
+    text-align: center;
+    margin-bottom: 200px;
+    color: white;
+}
+.judul h1{
+transform: translateY(300px);
+    
+}
+.samping{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: white;
+    width: 450px;
+    height: 150px;
+}
+.wisata3{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-top: 50px;
+    transform: translateY(100px);
+}
+.tulisan6{
+    text-decoration: none;
+    color: blue;
+}
+.background3{
+    background-image: url(aldrin-rachman-pradana-xS4ZbL9oe5o-unsplash\ \(1\).jpg);
+    width: 100%;
+    height: 70vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.background4{
+    background-image: url(laffayette2.jpg);
+    width: 100%;
+    height: 161vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+    margin-top: px;
+}
+.garis{
+    background-color: rgb(121, 115, 115);
+    height: 20px;
+}
+.background5{
+    background-image: url(hawaibg3.jpg);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.hawai{
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 0 0 10px rgb(255, 148, 26);
+    transform: translateY(200px);
+    height: 80vh;
+    align-items: center;
+}
+.sampingnya{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+.sampingnya a{
+    text-decoration: none;
+    color: blue;
+}
+.biru{
+    color: blue;
+}
+.kotak2{
+    background-color: gray;
+    align-items: center;
+    text-align: center;
+    border-radius: 15px;
+    padding: 10px;
+    transition: 0.5s;
+    box-shadow: 0 0 10px;
+}
+.kotak2:hover{
+    background-color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    width: 200px;
+    height: 20px;
+    color: blue;
+}
+.kotak2 a{
+    text-decoration: none;
+    color: black;
+}
+.nomer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    transform: translateY(-300px);
+}
+.kotak3{
+    background-color: rgba(62, 80, 90, 0.466);
+    align-items: center;
+    text-align: center;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 0 10px;
+    transition: 0.5s;
+}
+.kotak3 a{
+    text-decoration: none;
+    color: black;
+}
+.kotak3:hover{
+    background-color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    width: 220px;
+    height: 30px;
+    color: blue;
+}
+.bawahan{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    transform: translateY(-400px);
+}
+.background7{
+    background-image: url(coban\ background.webp);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.background8{
+    background-image: url(jatimparkbg.jpg);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.background9{
+    background-image: url(pantai\ bg.webp);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.background10{
+    background-image: url(lafayette.jpg);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.background11{
+    background-image: url(cahayabarubg.jpg);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.background12{
+    background-image: url(nogokelingbg.webp);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.background13{
+    background-image: url(urban3bg.jpg);
+    width: 100%;
+    height: 139vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: multiply;
+}
+.bgclass{
+    margin-top: -100px;
+}
